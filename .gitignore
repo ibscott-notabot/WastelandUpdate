@@ -1,0 +1,6 @@
+# Only publish the reviewed source and documentation.
+*
+!.gitignore
+!README.md
+!CHANGELOG.md
+!build.py
